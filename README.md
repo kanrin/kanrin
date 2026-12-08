@@ -1,4 +1,4 @@
 ## Hi there
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Kanrin)](https://github.com/Christmas/github-readme-stats)
+[![Top Langs](https://metrics.lecoq.io/insights/Kanrin)](https://metrics.lecoq.io)
 
